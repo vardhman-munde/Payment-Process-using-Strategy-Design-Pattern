@@ -11,7 +11,7 @@ class UpiStrategy implements paymentStrategy
         // - Username: 3 to 50 alphanumeric characters, dots, hyphens, or underscores
         // - '@' symbol
         // - Bank handle: 2 to 20 lowercase/uppercase letters or digits
-        String upiRegex = "^[a-zA-Z0-9.\\-_]{3,50}@[a-zA-Z0-9]{2,20}$";
+        String upiRegex = "^[a-zA-Z0-9.\\-_]{3,50}@[okhdfc,okyes,okybl]{2,10}$";
 
         return req.trim().matches(upiRegex);
     }
